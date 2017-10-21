@@ -7,7 +7,7 @@ A Weird name right.Not really . It was once a part of india. A exotic valley whi
 
 It will be a pain killer while automating a UI projects. Hey folks , you do not have to worry about maintaining bulk excel files for hybrid automation framework. kabo will do it for you using Behavior-driven development approach. Automation does not mean writing ugly driver.findElement code everywhere in the test scripts. It should be well organized so that maintenance become easy. 
 
-   From now on forget about creating webDriver instances , forget about the pain you have endured to handles windows. 
+   From now on forget about creating webDriver instances , forget about the pain you have endured to handles windows. Your only concentration should be on business logic or we call the core functionality.
 
 ## What is Behavior-driven development?
 
@@ -30,7 +30,7 @@ public void something(){
 kabo will bring the power of JBehave and Junit right to your IDE with just a maven dependency . 
 
 ## What will be there in the initial release ?
-Hmm, Only selenium. But second release onwards, will provide support for API automation and native mobile app automation. 
+Hmm, Only selenium. But second release onwards, will provide support for API automation and native mobile app automation and Aplitools eye too look after your UI, out  of the box saucelab or browserstack integration. 
 
 So stay updated, for the initial version release .
 
