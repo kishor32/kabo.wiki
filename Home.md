@@ -1,7 +1,8 @@
 ### Welcome to the kabo wiki!
 
 ## What is kabo?
-A Weird name right.Not really . It was once a part of india. A exotic valley which was once a part of the kingdom of Manipur. Obviously it is not the only reason I named this framework. My motive is to make people's life a bit easier. 
+A Weird name right.Not really . It was once a part of India. A exotic valley which was once a part of the kingdom of Manipur. Obviously it is not the only reason I named this framework as kabo. While naming I am following Anjuta's path, the famous Gnome IDE(https://developer.gnome.org/anjuta-faqs/stable/general-name.html.en)
+My motive is to make people's life a bit easier. 
 
 ## What kabo will do?
 
