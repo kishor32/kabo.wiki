@@ -13,6 +13,8 @@ It will be a pain killer while automating a UI project. Hey folks , you do not h
 ## What is Behavior-driven development?
 
 From now on start writing your test cases in a format everyone understand. Is not it fabulous(read in abish mathew's accent) if you start writing your test cases like below 
+
+### Test case: test.story
    ```
     Given something 
     When I do this 
