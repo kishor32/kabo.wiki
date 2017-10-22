@@ -16,21 +16,62 @@ From now on start writing your test cases in a format everyone understand. Is no
 
 ### Test case: test.story
    ```
-    Given something 
-    When I do this 
-    Then that should happen
-    And That should happen too.
-   
-Write your Step Definations in class like 
+Meta:
 
-@Given("something")
-public void something(){
- 
-/* Your business logic*/
+Narrative:
+As a user
+I want to perform an action
+So that I can achieve a business goal
+
+Scenario: scenario description
+
+Given something 
+When I do this 
+Then that should happen
+And That should happen too.
+
+### Step definition class : 
+
+Write your Step Definition class like below
+
+import com.kabo.core.behavior.StepDefinition;
+import org.jbehave.core.annotations.Given;
+import org.jbehave.core.annotations.Then;
+import org.jbehave.core.annotations.When;
+
+
+public class GivenStepDefination implements StepDefinition{
+
+
+    @Given("something")
+    public void something(){
+
+        System.out.println("something");
+    }
+
+    @When("I do this")
+    public void do_this(){
+
+        System.out.println("Do this");
+    }
+
+    @Then("that should happened")
+    public void assert_what_happened(){
+
+        System.out.println("that should happened");
+    }
+
+    @Then("That should happen too.")
+    public void oh_some_more_assertion(){
+
+        System.out.println("That should happen too");
+    }
 }
 
 
 and run them as normal TestNG test as below
+
+### TestNG test case class 
 
 import com.kabo.core.behavior.StepDefinition;
 import com.kabo.core.behavior.TestRunner;
