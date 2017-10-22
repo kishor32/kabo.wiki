@@ -101,7 +101,7 @@ public class SampleTestCase {
 ``` 
 
 
-kabo will bring the power of JBehave and Junit right to your IDE with just a maven dependency . 
+kabo will bring the power of JBehave and TestNg right to your IDE with just a maven dependency . 
 
 ## What will be there in the initial release ?
 Hmm, Only selenium. But from second release onwards, will provide support for API automation and native mobile app automation and Aplitools eye too look after your UI, out  of the box saucelab or browserstack integration. 
