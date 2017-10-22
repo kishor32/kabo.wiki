@@ -18,18 +18,18 @@ From now on start writing your test cases in a format everyone understand. Is no
     When I do this 
     Then that should happen
     And That should happen too.
-    ```
+   
 Write your Step Definations in class like 
-```
+
 @Given("something")
 public void something(){
  
 /* Your business logic*/
 }
-```
+
 
 and run them as normal TestNG test as below
-```
+
 import com.kabo.core.behavior.StepDefinition;
 import com.kabo.core.behavior.TestRunner;
 import org.testng.annotations.BeforeTest;
@@ -53,7 +53,6 @@ public class SampleTestCase {
         StepDefinition definition=new GivenStepDefination();
         testRunner.runTests(500,definition);
     }
-    
 }
 ``` 
 
