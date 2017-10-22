@@ -116,7 +116,7 @@ PLATFORM=Mac OS
 
 PROCESSOR=64
 
-PATH_TO_DRIVER=some path to chromedriver or whatever river we are going to use 
+PATH_TO_DRIVER=some path to chromedriver or whatever driver we are going to use 
 # ------------------------
 ```
 
