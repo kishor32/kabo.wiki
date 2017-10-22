@@ -13,21 +13,51 @@ It will be a pain killer while automating a UI project. Hey folks , you do not h
 ## What is Behavior-driven development?
 
 From now on start writing your test cases in a format everyone understand. Is not it fabulous(read in abish mathew's accent) if you start writing your test cases like below 
-
+   ```
     Given something 
     When I do this 
     Then that should happen
     And That should happen too.
-
+    ```
 Write your Step Definations in class like 
-
+```
 @Given("something")
 public void something(){
  
 /* Your business logic*/
-
 }
- 
+```
+
+and run them as normal TestNG test as below
+```
+import com.kabo.core.behavior.StepDefinition;
+import com.kabo.core.behavior.TestRunner;
+import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Test;
+
+public class SampleTestCase {
+    
+    TestRunner testRunner;
+    
+    @BeforeTest
+    public void before_test(){
+        
+        testRunner=new TestRunner();
+    }
+    
+    @Test
+    public void my_first_kabo_test(){
+        
+        /*500 is the configurable story time out*/
+
+        StepDefinition definition=new GivenStepDefination();
+        testRunner.runTests(500,definition);
+    }
+    
+}
+``` 
+
+
 kabo will bring the power of JBehave and Junit right to your IDE with just a maven dependency . 
 
 ## What will be there in the initial release ?
