@@ -114,6 +114,30 @@ Given a negative scenario
 ```
 kabo will automatically set up the things for you.
 
+## Don't want TestNG?
+Okay, if you do not want to write TestNG test classes, the you can run your test cases by writing a PSVM program
+like below:
+```
+import com.kabo.core.behavior.StepDefinition;
+import com.kabo.core.behavior.TestRunner;
+
+public class SampleTestCase {
+    public  static void main(String[]args){
+
+        TestRunner testRunner=new TestRunner();
+        
+        /*For example your sign up module*/
+        StepDefinition signup=new signupSteps();
+        
+        /*For example your login module */
+        StepDefinition login=new loginSteps();
+
+        testRunner.runTests(500,signupSteps, loginSteps);
+    }
+
+}
+``` 
+
 ## How to create WebDriver Object?
 Forget about old techniques. Just create a file **kabo.properties** in the project root directory and then copy paste the below. voila! you are good to go without writing a single line of code. kabo will take care rest of the things for you. Smart enough? 
 
