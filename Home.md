@@ -26,10 +26,10 @@ So that I can achieve a business goal
 
 Scenario: scenario description
 
-Given something 
-When I do this 
-Then that should happen
-And That should happen too.
+**Given** something 
+**When** I do this 
+**Then** that should happen
+**And** That should happen too.
 
 ### Step definition class : 
 
@@ -104,7 +104,7 @@ public class SampleTestCase {
 kabo will bring the power of JBehave and TestNg right to your IDE with just a maven dependency . 
 
 ## How to create WebDriver Object?
-Forget about old techniques. Just create a file kabo.properties in the project root directory and then copy paste the below. voila! you are good to go without writing a single line of code. kabo will take care rest of the things for you. Smart enough? 
+Forget about old techniques. Just create a file **kabo.properties** in the project root directory and then copy paste the below. voila! you are good to go without writing a single line of code. kabo will take care rest of the things for you. Smart enough? 
 
 ```
 #kabo automation framework
