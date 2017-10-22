@@ -1,7 +1,5 @@
 Welcome to the era of  Automation.
 
-{This framework is dedicated to Kankana Bordoloi}
-
 Developer 
 
 Kishor Jyoti Sarma
