@@ -115,7 +115,7 @@ Given a negative scenario
 kabo will automatically set up the things for you.
 
 ## Don't want TestNG?
-Okay, if you do not want to write TestNG test classes, the you can run your test cases by writing a PSVM program
+Okay, if you do not want to write TestNG test classes, then you can run your test cases by writing a PSVM program
 like below:
 ```
 import com.kabo.core.behavior.StepDefinition;
@@ -137,6 +137,13 @@ public class SampleTestCase {
 
 }
 ``` 
+## Do you know kabo generate reports for you ?
+Yes, you can write sophisticated report (forget your ugly testNG report) with just a simple method call.
+```
+Report.write( String testName, String des, boolean isStatus, boolean isNegative)
+```
+Test report with name kabo.html will be auto generated as below:
+![kabo.html](http://www.techbeamers.com/wp-content/uploads/2016/05/Live-Extent-Report-Example.png)
 
 ## How to create WebDriver Object?
 Forget about old techniques. Just create a file **kabo.properties** in the project root directory and then copy paste the below. voila! you are good to go without writing a single line of code. kabo will take care rest of the things for you. Smart enough? 
