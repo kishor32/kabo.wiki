@@ -104,7 +104,7 @@ public class SampleTestCase {
 kabo will bring the power of JBehave and TestNg right to your IDE with just a maven dependency . 
 
 ## How to create WebDriver Object?
-Forget about old techniques. Just create a file kabo.properties in the project root directory and then copy paste the below:
+Forget about old techniques. Just create a file kabo.properties in the project root directory and then copy paste the below. voila! you are good to go. kabo will take care rest of the things for you.
 
 ```
 #kabo automation framework
