@@ -103,6 +103,23 @@ public class SampleTestCase {
 
 kabo will bring the power of JBehave and TestNg right to your IDE with just a maven dependency . 
 
+## How to create WebDriver Object?
+Forget about old techniques. Just create a file kabo.properties in the project root directory and then copy paste the below:
+
+```
+#kabo automation framework
+#Do Not Change the below Keys. Change the value as per your choice
+
+BROWSER=chrome
+
+PLATFORM=Mac OS
+
+PROCESSOR=64
+
+PATH_TO_DRIVER=some path to chromedriver or whatever river we are going to use 
+# ------------------------
+```
+
 ## What will be there in the initial release ?
 Hmm, Only selenium. But from second release onwards, will provide support for API automation and native mobile app automation and Aplitools eye too look after your UI, out  of the box saucelab or browserstack integration. 
 
