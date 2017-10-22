@@ -15,8 +15,9 @@ It will be a pain killer while automating a UI project. Hey folks , you do not h
 From now on start writing your test cases in a format everyone understand. Is not it fabulous(read in abish mathew's accent) if you start writing your test cases like below:
 
 ```
-Meta:
 ### Test case: test.story
+
+Meta:
 
 Narrative:
 As a user
