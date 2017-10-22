@@ -26,10 +26,10 @@ So that I can achieve a business goal
 
 Scenario: scenario description
 
-**Given** something 
-**When** I do this 
-**Then** that should happen
-**And** That should happen too.
+Given something 
+When I do this 
+Then that should happen
+And That should happen too.
 
 ### Step definition class : 
 
