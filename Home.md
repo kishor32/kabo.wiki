@@ -103,6 +103,17 @@ public class SampleTestCase {
 
 kabo will bring the power of JBehave and TestNg right to your IDE with just a maven dependency . 
 
+## How to specify positive and negative scenario in a test?
+Just start writing your story as
+```
+Given a positive scenario
+```
+or
+```
+Given a negative scenario
+```
+kabo will automatically set up the things for you.
+
 ## How to create WebDriver Object?
 Forget about old techniques. Just create a file **kabo.properties** in the project root directory and then copy paste the below. voila! you are good to go without writing a single line of code. kabo will take care rest of the things for you. Smart enough? 
 
